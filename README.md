@@ -4,7 +4,7 @@
   </a>
 </p>
 
-Soy estudiante de Ingeniería Informática en la Universidad de Málaga con un fuerte interés por el desarrollo de software, blockchain y la inteligencia artificial. Me encanta aprender, colaborar en proyectos tecnológicos y participar en eventos que reúnan a la comunidad tech, para poder poner a prueba mis conocimientos y aprender las novedades de este sector.
+Soy Ingenierio informático por la Universidad de Málaga con un fuerte interés por el desarrollo de software, blockchain y la inteligencia artificial. Me encanta aprender, colaborar en proyectos tecnológicos y participar en eventos que reúnan a la comunidad tech, para poder poner a prueba mis conocimientos y aprender las novedades de este sector.
 
 ---
 ## 💼 Sobre mí
@@ -16,6 +16,14 @@ Soy estudiante de Ingeniería Informática en la Universidad de Málaga con un f
 - 📑 Actualmente abierto a `ofertas laborales`, descarga mi [CV aquí](https://drive.google.com/uc?export=download&id=TU_ID_DE_ARCHIVO)
 ---
 
+## 📫 Conecta conmigo
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/luis-emilio-vasquez-vera/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:emiliovasver.dev@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+---
 ## 🛠️ Tecnologías y herramientas
 
 ### Lenguajes de programación
@@ -54,13 +62,5 @@ Soy estudiante de Ingeniería Informática en la Universidad de Málaga con un f
 
 ---
 
-## 📫 Conecta conmigo
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/luis-emilio-vasquez-vera/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:emiliovasver.dev@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-  
----
 
 ¡Gracias por visitar mi perfil! :)
