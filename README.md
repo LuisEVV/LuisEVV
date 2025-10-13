@@ -4,7 +4,7 @@
   </a>
 </p>
 
-Soy Ingenierio informático por la Universidad de Málaga con un fuerte interés por el desarrollo de software, blockchain y la inteligencia artificial. Me encanta aprender, colaborar en proyectos tecnológicos y participar en eventos que reúnan a la comunidad tech, para poder poner a prueba mis conocimientos y aprender las novedades de este sector.
+Soy Ingenierio informático por la Universidad de Málaga, Mis enfoques principales son el desarrollo de software, blockchain y la IA (sobretodo modelos de machine learning). Me encanta aprender, colaborar en proyectos tecnológicos y participar en eventos que reúnan a la comunidad tech, para poder poner a prueba mis conocimientos y aprender las novedades de este sector.
 
 ---
 ## 💼 Sobre mí
