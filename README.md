@@ -1,66 +1,91 @@
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&repeat=false&width=435&lines=Hi+my+name+is+Luis" alt="Typing SVG" />
+  <a href="https://luisevv.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+      <img src="./assets/banner-light.png" alt="Luis Emilio Vásquez Vera — Data Engineer. Engineering data into value." width="100%">
+    </picture>
   </a>
 </p>
 
-Soy Ingenierio informático por la Universidad de Málaga, Mis enfoques principales son el desarrollo de software, blockchain y la IA (sobretodo modelos de machine learning). Me encanta aprender, colaborar en proyectos tecnológicos y participar en eventos que reúnan a la comunidad tech, para poder poner a prueba mis conocimientos y aprender las novedades de este sector.
-
----
-## 💼 Sobre mí
-
-- 🎓 Graduado en Ingeniería Informática en la Universidad de Málaga (2021–2025) [Información](http://uma.es/grado-en-ingenieria-informatica)
-- 💻 Apasionado por la IA, Blockchain y desarrollo de software FullStack
-- 🧠 Experiencia en desarrollo de software 
-- 📚 En constante aprendizaje, aprendiendo las tecnologías más novedosas del sector
-- 📑 Actualmente abierto a `ofertas laborales`, descarga mi [CV aquí](https://drive.google.com/uc?export=download&id=TU_ID_DE_ARCHIVO)
----
-
-## 📫 Conecta conmigo
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/luis-emilio-vasquez-vera/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:emiliovasver.dev@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://luisevv.github.io/"><b>Portfolio ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://luisevv.github.io/cv/cv-en.pdf">CV (EN) ↓</a> &nbsp;·&nbsp;
+  <a href="https://luisevv.github.io/cv/cv-es.pdf">CV (ES) ↓</a> &nbsp;·&nbsp;
+  <a href="mailto:emiliovasver.dev@gmail.com">Contact ↗</a>
 </p>
 
+## `01 /` About me
+
+I'm a Computer Engineer with an MSc in Big Data Analytics and Visualization, focused on **data engineering, enterprise ETL, data quality and applied machine learning**.
+
+My experience spans financial data integration at EY, predictive model integration in the energy sector and software engineering projects. I enjoy building reliable systems that turn raw data into useful information.
+
+`INGEST` → `TRANSFORM` → `VALIDATE` → `SERVE`
+
+## `02 /` Selected work
+
+<table>
+  <tr>
+    <td width="76" align="center"><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM"><img src="./assets/steam.svg" width="64" alt="Pixel game controller"></a></td>
+    <td><b><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Steam Recommender System ↗</a></b><br><sub>DATA ENGINEERING / MACHINE LEARNING · MASTER'S THESIS</sub><br><br>Hybrid recommendation engine built from Steam interaction data. Covers API ingestion, preprocessing, SVD, TF-IDF, cold-start strategies and offline ranking evaluation. Served through a FastAPI REST API.<br><br><code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code><br><br><b>414,809</b> raw interactions · <b>389,371</b> after filtering · <b>3,328</b> games in the evaluation catalog.</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/LuisEVV/EventCred-TFG"><img src="./assets/eventcred.svg" width="64" alt="Pixel credential card"></a></td>
+    <td><b><a href="https://github.com/LuisEVV/EventCred-TFG">EventCred ↗</a></b><br><sub>DIGITAL IDENTITY / SOFTWARE ENGINEERING · BACHELOR'S THESIS</sub><br><br>Proof of concept for event registration and digital credential issuance, including a local wallet and selective disclosure of attributes using W3C Verifiable Credentials.<br><br><code>Node.js</code> <code>Express</code> <code>JSON-LD</code> <code>SD-JWT</code></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/piedadpg33/vote-system"><img src="./assets/voting.svg" width="64" alt="Pixel ballot box"></a></td>
+    <td><b><a href="https://github.com/piedadpg33/vote-system">Decentralized Voting System ↗</a></b><br><sub>BLOCKCHAIN / FULL STACK · FORTRIS TEAM PROJECT</sub><br><br>Collaborative parliamentary voting application with wallet-based authentication, digitally signed votes and on-chain results.<br><br><code>React</code> <code>Node.js</code> <code>MySQL</code> <code>Solidity</code> <code>Ethereum Sepolia</code> <code>WalletConnect</code></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://luisevv.github.io/"><img src="./assets/portfolio.svg" width="64" alt="Pixel robot"></a></td>
+    <td><b><a href="https://luisevv.github.io/">Interactive Data Playground ↗</a></b><br><sub>CREATIVE DEVELOPMENT / PERSONAL PORTFOLIO</sub><br><br>Bilingual portfolio with a reactive pixel grid, Canvas sprites, an interactive ETL visualization and light/dark themes.<br><br><code>JavaScript</code> <code>Canvas 2D</code> <code>CSS</code> <code>GitHub Actions</code> · <a href="https://github.com/LuisEVV/LuisEVV.github.io">Source code</a></td>
+  </tr>
+</table>
+
+## `03 /` Professional experience
+
+**Ernst & Young (EY)** — Data Intelligence & Delivery Intern  
+`Aug 2025 – Aug 2026` · Málaga, Spain
+
+- Automated ETL workflows with Alteryx and Python, integrating financial data from SAP and other sources.
+- Prepared analytical cubes, data models and Power BI dashboards; implemented recurring data quality checks.
+
+**Vortico Tech** — Data / Machine Learning Engineering Intern  
+`Jan 2025 – Jun 2025` · Málaga, Spain
+
+- Worked on Elektrogauge, a predictive solution for electricity volumes and prices.
+- Integrated predictive models into Python backend APIs using Flama.
+
+**Fortris** — University–industry blockchain development project  
+`May 2025 – Jul 2025` · Málaga, Spain
+
+- Collaborated on the decentralized parliamentary voting application featured above.
+
+## `04 /` Technical toolbox
+
+| Domain | Tools and competencies |
+| :-- | :-- |
+| **Data engineering** | Python · SQL · Alteryx · Pandas · ETL · Data modeling · Data quality · Power Automate |
+| **Machine learning** | Scikit-learn · NumPy · SVD · TF-IDF · Predictive modeling · Recommender systems |
+| **Databases** | MySQL · SQL Server · MongoDB · SAP HANA |
+| **Cloud** | Microsoft Azure · AWS (fundamentals) |
+| **Business intelligence** | Power BI · Tableau |
+| **Development** | FastAPI · Node.js · React · Git · Linux · R · Java |
+
+## `05 /` Learning journey
+
+**MSc · Big Data Analytics and Visualization** — UNIR  
+`Nov 2025 – Jul 2026`
+
+**BSc · Computer Engineering (Computing specialization)** — University of Málaga  
+`Sep 2021 – Jul 2025`
+
+**Certification:** Microsoft Certified: Azure Fundamentals (AZ-900)  
+**Languages:** Spanish (native) · English (B2, British Council)
+
 ---
-## 🛠️ Tecnologías y herramientas
 
-### Lenguajes de programación
-
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Frameworks y herramientas
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-#### Herramientas y frameworks
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### Bases de datos
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-FF0000?style=for-the-badge&logo=oracle&logoColor=white)
-
-
----
-
-## 📜 Certificaciones
-
-- 📚 *Curso de extensión universitaria en tecnologías blockchain* – Universidad de Málaga (2025)
-
----
-
-
-¡Gracias por visitar mi perfil! :)
+<p align="center"><code>GOOD DATA. BETTER DECISIONS.</code></p>
+<p align="center"><a href="https://luisevv.github.io/">Explore the full interactive portfolio ↗</a></p>
