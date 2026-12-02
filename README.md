@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://luisevv.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-      <img src="./assets/banner-light.png" alt="Luis Emilio Vásquez Vera — Data Engineer. Engineering data into value." width="100%">
-    </picture>
+    <img src="./assets/banner-dark.png" alt="Luis Emilio Vásquez Vera — Data Engineer. Engineering data into value." width="100%">
   </a>
 </p>
 
@@ -27,19 +23,19 @@ My experience spans financial data integration at EY, predictive model integrati
 
 <table>
   <tr>
-    <td width="76" align="center"><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM"><img src="./assets/steam.svg" width="64" alt="Pixel game controller"></a></td>
+    <td width="76" align="center"><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM"><img src="./assets/steam.png" width="64" alt="Pixel game controller"></a></td>
     <td><b><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Steam Recommender System ↗</a></b><br><sub>DATA ENGINEERING / MACHINE LEARNING · MASTER'S THESIS</sub><br><br>Hybrid recommendation engine built from Steam interaction data. Covers API ingestion, preprocessing, SVD, TF-IDF, cold-start strategies and offline ranking evaluation. Served through a FastAPI REST API.<br><br><code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code><br><br><b>414,809</b> raw interactions · <b>389,371</b> after filtering · <b>3,328</b> games in the evaluation catalog.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/LuisEVV/EventCred-TFG"><img src="./assets/eventcred.svg" width="64" alt="Pixel credential card"></a></td>
+    <td align="center"><a href="https://github.com/LuisEVV/EventCred-TFG"><img src="./assets/eventcred.png" width="64" alt="Pixel credential card"></a></td>
     <td><b><a href="https://github.com/LuisEVV/EventCred-TFG">EventCred ↗</a></b><br><sub>DIGITAL IDENTITY / SOFTWARE ENGINEERING · BACHELOR'S THESIS</sub><br><br>Proof of concept for event registration and digital credential issuance, including a local wallet and selective disclosure of attributes using W3C Verifiable Credentials.<br><br><code>Node.js</code> <code>Express</code> <code>JSON-LD</code> <code>SD-JWT</code></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/piedadpg33/vote-system"><img src="./assets/voting.svg" width="64" alt="Pixel ballot box"></a></td>
+    <td align="center"><a href="https://github.com/piedadpg33/vote-system"><img src="./assets/voting.png" width="64" alt="Pixel ballot box"></a></td>
     <td><b><a href="https://github.com/piedadpg33/vote-system">Decentralized Voting System ↗</a></b><br><sub>BLOCKCHAIN / FULL STACK · FORTRIS TEAM PROJECT</sub><br><br>Collaborative parliamentary voting application with wallet-based authentication, digitally signed votes and on-chain results.<br><br><code>React</code> <code>Node.js</code> <code>MySQL</code> <code>Solidity</code> <code>Ethereum Sepolia</code> <code>WalletConnect</code></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://luisevv.github.io/"><img src="./assets/portfolio.svg" width="64" alt="Pixel robot"></a></td>
+    <td align="center"><a href="https://luisevv.github.io/"><img src="./assets/portfolio.png" width="64" alt="Pixel robot"></a></td>
     <td><b><a href="https://luisevv.github.io/">Interactive Data Playground ↗</a></b><br><sub>CREATIVE DEVELOPMENT / PERSONAL PORTFOLIO</sub><br><br>Bilingual portfolio with a reactive pixel grid, Canvas sprites, an interactive ETL visualization and light/dark themes.<br><br><code>JavaScript</code> <code>Canvas 2D</code> <code>CSS</code> <code>GitHub Actions</code> · <a href="https://github.com/LuisEVV/LuisEVV.github.io">Source code</a></td>
   </tr>
 </table>
