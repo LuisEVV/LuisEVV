@@ -6,8 +6,10 @@
 
 <p align="center">
   <a href="https://luisevv.github.io/"><b>Portfolio ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://luisevv.github.io/cv/cv-en.pdf">CV (EN) ↓</a> &nbsp;·&nbsp;
-  <a href="https://luisevv.github.io/cv/cv-es.pdf">CV (ES) ↓</a> &nbsp;·&nbsp;
+  <a href="https://luisevv.github.io/cv/cv-en.pdf?v=21a91dd">CV (EN) ↓</a> &nbsp;·&nbsp;
+  <a href="https://luisevv.github.io/cv/cv-es.pdf?v=21a91dd">CV (ES) ↓</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/luis-emilio-vasquez-vera/">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/LuisEVV">GitHub ↗</a> &nbsp;·&nbsp;
   <a href="mailto:emiliovasver.dev@gmail.com">Contact ↗</a>
 </p>
 
