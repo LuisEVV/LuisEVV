@@ -26,7 +26,7 @@ My experience spans financial data integration at EY, predictive model integrati
 <table>
   <tr>
     <td width="76" align="center"><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM"><img src="./assets/steam.png" width="64" alt="Pixel game controller"></a></td>
-    <td><b><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Steam Recommender System ↗</a></b><br><sub>DATA ENGINEERING / MACHINE LEARNING · MASTER'S THESIS</sub><br><br>Hybrid recommendation engine built from Steam interaction data. Covers API ingestion, preprocessing, SVD, TF-IDF, cold-start strategies and offline ranking evaluation. Served through a FastAPI REST API.<br><br><code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code><br><br><b>414,809</b> raw interactions · <b>389,371</b> after filtering · <b>3,328</b> games in the evaluation catalog.</td>
+    <td><b><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Steam Recommender System ↗</a></b><br><sub>DATA ENGINEERING / MACHINE LEARNING · MASTER'S THESIS</sub><br><br>Hybrid recommendation engine built from Steam interaction data. Covers API ingestion, preprocessing, SVD, TF-IDF, cold-start strategies and offline ranking evaluation. Served through a FastAPI REST API.<br><br><code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code><br><br><b>414,809</b> raw interactions · <b>389,371</b> after filtering · <b>3,328</b> games in the evaluation catalog.<br><br><a href="https://youtu.be/NCfpuJb_X3c">Watch the SteamRec demo ↗</a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/LuisEVV/EventCred-TFG"><img src="./assets/eventcred.png" width="64" alt="Pixel credential card"></a></td>
@@ -48,7 +48,7 @@ My experience spans financial data integration at EY, predictive model integrati
 `Aug 2025 – Aug 2026` · Málaga, Spain
 
 - Automated ETL workflows with Alteryx and Python, integrating financial data from SAP and other sources.
-- Prepared analytical cubes, data models and Power BI dashboards; implemented recurring data quality checks.
+- Prepared analytical cubes, data models and Power BI dashboards; implemented recurring data quality checks and automated the completion of the 571 audit document used to record changes, data extracts and the tools used.
 
 **Vortico Tech** — Data / Machine Learning Engineering Intern  
 `Jan 2025 – Jun 2025` · Málaga, Spain
@@ -75,7 +75,7 @@ My experience spans financial data integration at EY, predictive model integrati
 ## `05 /` Learning journey
 
 **MSc · Big Data Analytics and Visualization** — UNIR  
-`Nov 2025 – Jul 2026`
+`Nov 2025 – Nov 2026`
 
 **BSc · Computer Engineering (Computing specialization)** — University of Málaga  
 `Sep 2021 – Jul 2025`
