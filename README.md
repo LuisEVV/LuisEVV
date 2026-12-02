@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://luisevv.github.io/">
-    <img src="./assets/banner-dark.png" alt="Luis Emilio Vásquez Vera — Data Engineer. Engineering data into value." width="100%">
+    <img src="./assets/banner-grayscale.png" alt="Luis Emilio Vásquez Vera — Data Engineer. Engineering data into value." width="100%">
   </a>
 </p>
 
