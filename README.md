@@ -13,13 +13,26 @@
   <a href="mailto:emiliovasver.dev@gmail.com">Contact ↗</a>
 </p>
 
-## `01 /` About me
-
 I'm a Computer Engineer with an MSc in Big Data Analytics and Visualization, focused on **data engineering, enterprise ETL, data quality and applied machine learning**.
 
-My experience spans financial data integration at EY, predictive model integration in the energy sector and software engineering projects. I enjoy building reliable systems that turn raw data into useful information.
+## `01 /` Professional experience
 
-`INGEST` → `TRANSFORM` → `VALIDATE` → `SERVE`
+**Ernst & Young (EY)** — Data Intelligence & Delivery Intern<br>
+`Aug 2025 – Aug 2026` · 1 year · Málaga, Spain
+
+- Automated ETL workflows for SAP and other financial data sources using **Alteryx and Python**.
+- Added **recurring data quality checks** and automated completion of the 571 audit document used to record changes, data extracts and tools.
+- Prepared analytical cubes, data models and **Power BI** dashboards.
+
+**Vortico Tech** — Data / Machine Learning Engineering Intern<br>
+`Jan 2025 – Jun 2025` · Málaga, Spain
+
+- Integrated a model for forecasting electricity market volumes and prices into a **Python API built with Flama** for Elektrogauge.
+
+**Fortris** — University–industry blockchain development project<br>
+`May 2025 – Jul 2025` · Málaga, Spain
+
+- Collaborated on a [decentralized parliamentary voting application](https://github.com/piedadpg33/vote-system).
 
 ## `02 /` Selected work
 
@@ -42,26 +55,7 @@ My experience spans financial data integration at EY, predictive model integrati
   </tr>
 </table>
 
-## `03 /` Professional experience
-
-**Ernst & Young (EY)** — Data Intelligence & Delivery Intern  
-`Aug 2025 – Aug 2026` · Málaga, Spain
-
-- Automated ETL workflows with Alteryx and Python, integrating financial data from SAP and other sources.
-- Prepared analytical cubes, data models and Power BI dashboards; implemented recurring data quality checks and automated the completion of the 571 audit document used to record changes, data extracts and the tools used.
-
-**Vortico Tech** — Data / Machine Learning Engineering Intern  
-`Jan 2025 – Jun 2025` · Málaga, Spain
-
-- Worked on Elektrogauge, a predictive solution for electricity volumes and prices.
-- Integrated predictive models into Python backend APIs using Flama.
-
-**Fortris** — University–industry blockchain development project  
-`May 2025 – Jul 2025` · Málaga, Spain
-
-- Collaborated on the decentralized parliamentary voting application featured above.
-
-## `04 /` Technical toolbox
+## `03 /` Technical toolbox
 
 | Domain | Tools and competencies |
 | :-- | :-- |
@@ -72,7 +66,7 @@ My experience spans financial data integration at EY, predictive model integrati
 | **Business intelligence** | Power BI · Tableau |
 | **Development** | FastAPI · Node.js · React · Git · Linux · R · Java |
 
-## `05 /` Learning journey
+## `04 /` Learning journey
 
 **MSc · Big Data Analytics and Visualization** — UNIR  
 `Nov 2025 – Nov 2026`
