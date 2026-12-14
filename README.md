@@ -16,22 +16,33 @@ Computer Engineer with an MSc in Big Data Analytics and Visualization.
 
 ## `01 /` Professional experience
 
-**Ernst & Young (EY)** — Data Intelligence & Delivery Intern<br>
-`Aug 2025 – Aug 2026` · 1 year · Málaga, Spain
-
-- Automated ETL workflows for SAP and other financial data sources using **Alteryx and Python**.
-- Added **recurring data quality checks** and automated completion of the 571 audit document used to record changes, data extracts and tools.
-- Prepared analytical cubes, data models and **Power BI** dashboards.
-
-**Vortico Tech** — Data / Machine Learning Engineering Intern<br>
-`Jan 2025 – Jun 2025` · Málaga, Spain
-
-- Integrated a model for forecasting electricity market volumes and prices into a **Python API built with Flama** for Elektrogauge.
-
-**Fortris** — University–industry blockchain development project<br>
-`May 2025 – Jul 2025` · Málaga, Spain
-
-- Collaborated on a [decentralized parliamentary voting application](https://github.com/piedadpg33/vote-system).
+<table>
+  <tr>
+    <td>
+      <p><strong>Ernst &amp; Young (EY)</strong> — Data Intelligence &amp; Delivery Intern<br>
+      <code>Aug 2025 – Aug 2026</code> · 1 year · Málaga, Spain</p>
+      <ul>
+        <li>Automated ETL workflows for SAP and other financial data sources using <strong>Alteryx and Python</strong>.</li>
+        <li>Added <strong>recurring data quality checks</strong> and automated completion of the 571 audit document used to record changes, data extracts and tools.</li>
+        <li>Prepared analytical cubes, data models and <strong>Power BI</strong> dashboards.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p><strong>Vortico Tech</strong> — Data / Machine Learning Engineering Intern<br>
+      <code>Jan 2025 – Jun 2025</code> · Málaga, Spain</p>
+      <p>Integrated a model for forecasting electricity market volumes and prices into a <strong>Python API built with Flama</strong> for Elektrogauge.</p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p><strong>Fortris</strong> — University–industry blockchain development project<br>
+      <code>May 2025 – Jul 2025</code> · Málaga, Spain</p>
+      <p>Collaborated on a <a href="https://github.com/piedadpg33/vote-system">decentralized parliamentary voting application</a>.</p>
+    </td>
+  </tr>
+</table>
 
 ## `02 /` Selected work
 
@@ -67,14 +78,20 @@ Computer Engineer with an MSc in Big Data Analytics and Visualization.
 
 ## `04 /` Learning journey
 
-**MSc · Big Data Analytics and Visualization** — UNIR  
-`Nov 2025 – Nov 2026`
-
-**BSc · Computer Engineering (Computing specialization)** — University of Málaga  
-`Sep 2021 – Jul 2025`
-
-**Certification:** Microsoft Certified: Azure Fundamentals (AZ-900)  
-**Languages:** Spanish (native) · English (B2, British Council)
+<table>
+  <tr>
+    <td><strong>MSc · Big Data Analytics and Visualization</strong> — UNIR<br>
+    <code>Nov 2025 – Nov 2026</code></td>
+  </tr>
+  <tr>
+    <td><strong>BSc · Computer Engineering (Computing specialization)</strong> — University of Málaga<br>
+    <code>Sep 2021 – Jul 2025</code></td>
+  </tr>
+  <tr>
+    <td><strong>Certification:</strong> Microsoft Certified: Azure Fundamentals (AZ-900)<br>
+    <strong>Languages:</strong> Spanish (native) · English (B2, British Council)</td>
+  </tr>
+</table>
 
 ---
 
