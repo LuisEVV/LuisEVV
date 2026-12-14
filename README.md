@@ -88,6 +88,12 @@ Computer Engineer with an MSc in Big Data Analytics and Visualization.
     <code>Sep 2021 – Jul 2025</code></td>
   </tr>
   <tr>
+    <td><strong>University Extension Course in Blockchain Technologies</strong> — University of Málaga<br>
+    <code>2025</code><br>
+    Co-developed an Ethereum-based parliamentary voting system with my team in collaboration with Fortris and presented a live demo at the course closing event.<br>
+    <a href="https://decentralizedsecurity.es/clausura-curso-tecnologias-blockchain-universidad-de-malaga-2025#:~:text=Fortris%20%E2%80%93%20Sistema%20de%20votaci%C3%B3n%20parlamentaria%20sobre%20Ethereum">Course closing event and project presentation ↗</a></td>
+  </tr>
+  <tr>
     <td><strong>Certification:</strong> Microsoft Certified: Azure Fundamentals (AZ-900)<br>
     <strong>Languages:</strong> Spanish (native) · English (B2, British Council)</td>
   </tr>
