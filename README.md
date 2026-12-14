@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://luisevv.github.io/">
-    <img src="./assets/banner-grayscale.png" alt="Luis Emilio Vásquez Vera — Data Engineer. Engineering data into value." width="100%">
+    <img src="./assets/banner-compact.png" alt="Luis Emilio Vásquez Vera, Data Engineer" width="100%">
   </a>
 </p>
 
@@ -9,11 +9,10 @@
   <a href="https://luisevv.github.io/cv/cv-en.pdf?v=21a91dd">CV (EN) ↓</a> &nbsp;·&nbsp;
   <a href="https://luisevv.github.io/cv/cv-es.pdf?v=21a91dd">CV (ES) ↓</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/luis-emilio-vasquez-vera/">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="https://github.com/LuisEVV">GitHub ↗</a> &nbsp;·&nbsp;
   <a href="mailto:emiliovasver.dev@gmail.com">Contact ↗</a>
 </p>
 
-I'm a Computer Engineer with an MSc in Big Data Analytics and Visualization, focused on **data engineering, enterprise ETL, data quality and applied machine learning**.
+Computer Engineer with an MSc in Big Data Analytics and Visualization.
 
 ## `01 /` Professional experience
 
@@ -39,7 +38,7 @@ I'm a Computer Engineer with an MSc in Big Data Analytics and Visualization, foc
 <table>
   <tr>
     <td width="76" align="center"><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM"><img src="./assets/steam.png" width="64" alt="Pixel game controller"></a></td>
-    <td><b><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Steam Recommender System ↗</a></b><br><sub>DATA ENGINEERING / MACHINE LEARNING · MASTER'S THESIS</sub><br><br>Hybrid recommendation engine built from Steam interaction data. Covers API ingestion, preprocessing, SVD, TF-IDF, cold-start strategies and offline ranking evaluation. Served through a FastAPI REST API.<br><br><code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code><br><br><b>414,809</b> raw interactions · <b>389,371</b> after filtering · <b>3,328</b> games in the evaluation catalog.<br><br><a href="https://youtu.be/NCfpuJb_X3c">Watch the SteamRec demo ↗</a></td>
+    <td><b><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Steam Recommender System ↗</a></b><br><sub>DATA ENGINEERING / MACHINE LEARNING · MASTER'S THESIS</sub><br><br>Hybrid recommendation engine built from Steam interaction data. Covers API ingestion, preprocessing, SVD, TF-IDF, cold-start strategies and offline ranking evaluation. Served through a FastAPI REST API.<br><br><code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code><br><br><b>414,809</b> raw interactions · <b>389,371</b> after filtering · <b>3,328</b> games in the evaluation catalog.<br><br><a href="https://github.com/LuisEVV/Steam_Recomender_System_TFM">Code ↗</a> &nbsp;·&nbsp; <a href="https://youtu.be/NCfpuJb_X3c">Demo ↗</a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/LuisEVV/EventCred-TFG"><img src="./assets/eventcred.png" width="64" alt="Pixel credential card"></a></td>
